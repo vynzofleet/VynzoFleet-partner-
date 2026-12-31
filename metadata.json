@@ -1,0 +1,6 @@
+{
+  "name": "VynzoFleet",
+  "description": "Join Zomato as a Delivery Partner through VynzoFleet, Official Fleet Partner. Apply in under 2 minutes with weekly payouts and flexible timings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
