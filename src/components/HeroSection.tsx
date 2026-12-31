@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Bike, IndianRupee, MapPin, ShieldCheck } from 'lucide-react';
 
-const HERO_IMAGE = '/src/assets/images/rider_hero_delivery_1798718298325.jpg';
+const HERO_IMAGE = '/src/assets/images/rider_hero_zomato_branded_1798720278620.jpg';
 
 export function HeroSection() {
   const [imgFailed, setImgFailed] = useState(false);

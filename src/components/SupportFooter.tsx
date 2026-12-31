@@ -56,20 +56,22 @@ export function SupportBanner() {
 
 export function Footer() {
   return (
-    <footer className="w-full bg-brand-ink text-white/85">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
-        <div className="flex items-center gap-2.5 flex-wrap justify-center sm:justify-start">
-          <span className="font-display italic font-extrabold text-lg text-brand-red tracking-tight">
-            Vynzo<span className="text-white">Fleet</span>
+    <footer className="w-full bg-brand-ink text-white/90">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-center gap-2 text-center">
+        <p className="text-xs sm:text-sm font-medium text-white/90 tabular-nums">
+          <span className="font-display italic font-extrabold text-brand-red">Vynzo<span className="text-white">Fleet</span></span>
+          <span className="mx-2 text-white/35" aria-hidden="true">|</span>
+          <span>Zomato Delivery Partner Hiring</span>
+          <span className="mx-2 text-white/35" aria-hidden="true">|</span>
+          <span>
+            Support:{' '}
+            <a
+              href={PHONE_TEL}
+              className="font-semibold text-white underline underline-offset-2 hover:text-red-300 transition-colors"
+            >
+              {PHONE_DISPLAY}
+            </a>
           </span>
-          <span className="text-white/30" aria-hidden="true">·</span>
-          <span className="text-xs sm:text-[13px] text-white/75">
-            Official Fleet Partner
-          </span>
-        </div>
-
-        <p className="text-xs sm:text-[13px] text-white/70 tabular-nums">
-          © 2026 VynzoFleet — Official Fleet Partner · Call {PHONE_DISPLAY}
         </p>
       </div>
     </footer>

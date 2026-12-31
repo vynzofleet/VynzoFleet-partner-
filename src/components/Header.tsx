@@ -6,13 +6,18 @@ export const PHONE_TEL = 'tel:9019659417';
 export function Header() {
   return (
     <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-brand-border">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-14 sm:h-16 flex items-center justify-between gap-4 sm:gap-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[62px] sm:min-h-[68px] py-2 flex items-center justify-between gap-3 sm:gap-8">
         <a
           href="#top"
-          className="font-display italic font-extrabold text-[1.45rem] sm:text-[1.65rem] tracking-tight text-brand-red whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-red rounded-md"
-          aria-label="VynzoFleet Home"
+          className="flex flex-col shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-red rounded-md"
+          aria-label="VynzoFleet — Zomato Delivery Partner Hiring"
         >
-          Vynzo<span className="text-brand-ink">Fleet</span>
+          <span className="font-display italic font-extrabold text-[1.6rem] sm:text-[1.9rem] leading-none tracking-tight text-brand-red whitespace-nowrap">
+            Vynzo<span className="text-brand-ink">Fleet</span>
+          </span>
+          <span className="text-[11px] sm:text-xs font-semibold text-brand-muted leading-tight mt-1 whitespace-nowrap">
+            Zomato Delivery Partner Hiring
+          </span>
         </a>
 
         <nav
